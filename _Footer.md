@@ -1,1 +1,1 @@
-NodeJS implementation for [Nexss Programmer](https://github.com/nexssp/cli/wiki)
+NodeJS/JavaScript implementation for [Nexss Programmer](https://github.com/nexssp/cli/wiki)
